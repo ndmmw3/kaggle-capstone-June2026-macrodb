@@ -1,0 +1,22 @@
+fred_id,label,theme,units,freq,transform,blurb,latest_date,latest_value,headline_change,headline_label
+CPIAUCSL,Headline CPI,Inflation,Index 1982-84=100,Monthly,pct,Consumer prices for all items. The number people mean by 'inflation.',2026-05-01,333.979,4.27,YoY %
+CPILFESL,Core CPI,Inflation,Index 1982-84=100,Monthly,pct,CPI excluding food and energy. The Fed watches this for underlying trend.,2026-05-01,336.121,2.957,YoY %
+PCEPI,Headline PCE,Inflation,Index 2017=100,Monthly,pct,"Personal Consumption Expenditures price index, all items.",2026-05-01,131.527,4.073,YoY %
+PCEPILFE,Core PCE,Inflation,Index 2017=100,Monthly,pct,Core PCE — the Fed's official 2% inflation target measure.,2026-05-01,130.082,3.412,YoY %
+PPIFIS,PPI Final Demand,Inflation,Index 2009=100,Monthly,pct,Producer prices. Upstream pressure that can feed consumer inflation.,2026-05-01,157.659,6.416,YoY %
+PAYEMS,Nonfarm Payrolls,Labor,Thousands of persons,Monthly,level,Total jobs added/lost. The headline jobs number released first Friday.,2026-05-01,159001.0,172.0,Δ vs prior
+UNRATE,Unemployment Rate,Labor,Percent,Monthly,level,Share of the labor force without a job and actively looking.,2026-05-01,4.3,0.0,Δ vs prior
+CIVPART,Labor Force Participation,Labor,Percent,Monthly,level,Share of working-age population in the labor force. Context for UNRATE.,2026-05-01,61.8,0.0,Δ vs prior
+JTSJOL,JOLTS Job Openings,Labor,Thousands,Monthly,level,Open positions. A demand-side read on labor tightness.,2026-04-01,7618.0,731.0,Δ vs prior
+ICSA,Initial Jobless Claims,Labor,Number,Weekly,level,Weekly new unemployment filings. The highest-frequency labor signal.,2026-06-20,215000.0,-12000.0,Δ vs prior
+GDPC1,Real GDP,Growth,Billions of chained 2017 $,Quarterly,pct,Inflation-adjusted output. The broadest measure of growth.,2026-01-01,24180.419,2.685,YoY %
+PCEC96,Real Consumer Spending,Growth,Billions of chained 2017 $,Monthly,pct,Inflation-adjusted PCE. Consumption is ~70% of GDP.,2026-05-01,16773.4,2.128,YoY %
+DSPIC96,Real Disposable Income,Growth,Billions of chained 2017 $,Monthly,pct,After-tax income adjusted for inflation. Fuel for future spending.,2026-05-01,17983.8,0.016,YoY %
+INDPRO,Industrial Production,Growth,Index 2017=100,Monthly,pct,"Output of factories, mines, utilities. A cyclical pulse.",2026-05-01,102.647,1.666,YoY %
+PSAVERT,Personal Savings Rate,Growth,Percent,Monthly,level,Share of disposable income saved. A read on household financial cushion.,2026-05-01,3.0,0.0,Δ vs prior
+DGS2,2-Year Treasury,Rates & Conditions,Percent,Daily,level,Short-end yield. Tracks expected Fed policy.,2026-06-25,4.09,-0.02,Δ vs prior
+DGS10,10-Year Treasury,Rates & Conditions,Percent,Daily,level,Benchmark long-term yield. Drives mortgages and discount rates.,2026-06-25,4.4,-0.01,Δ vs prior
+T10Y2Y,10Y-2Y Spread,Rates & Conditions,Percent,Daily,level,Yield curve slope. Sustained inversion has preceded recessions.,2026-06-26,0.31,0.0,Δ vs prior
+FEDFUNDS,Fed Funds Rate,Rates & Conditions,Percent,Monthly,level,The Fed's policy rate.,2026-05-01,3.63,-0.01,Δ vs prior
+NFCI,Financial Conditions (NFCI),Rates & Conditions,Index,Weekly,level,Chicago Fed index. Positive = tighter than average conditions.,2026-06-19,-0.516,-0.003,Δ vs prior
+BAMLH0A0HYM2,High-Yield OAS,Rates & Conditions,Percent,Daily,level,High-yield credit spread. The cleanest market read on credit stress.,2026-06-25,2.78,0.02,Δ vs prior
